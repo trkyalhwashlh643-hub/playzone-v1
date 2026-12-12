@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="pzGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#090B14" />
+  <path d="M168 156L212 110L256 146L300 110L344 156L330 184H182L168 156Z" fill="url(#pzGrad)" />
+  <path d="M174 214C174 198 192 188 206 196L354 282C368 290 368 310 354 318L206 404C192 412 174 402 174 386V214Z" fill="url(#pzGrad)" />
+</svg>

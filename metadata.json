@@ -1,0 +1,6 @@
+{
+  "name": "PlayZone",
+  "description": "PlayZone V1 — Social multiplayer gaming lounge featuring Ludo, XO, Mafia, Word Guess, Draw & Guess, Trivia Quiz, Rock Paper Scissors, and Memory Challenge with friends, rooms, virtual coins, and bilingual Arabic/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
